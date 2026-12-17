@@ -29,8 +29,6 @@ begin
   if m ~ '(^| )DONS?( |$)|CAREME' then return '658'; end if;
   if m ~ 'DOUANE|DEDOUAN' then return '648'; end if;
   if m ~ '(^| )(FERRONNERIE|GABARITS?|VOLETS?|AUVENTS?|AVENTS?|JALOUSI?E|JALOUSQIE|RAMPES?|PARSOL|POLYCARBONATE|MACONNERIE|CHANTIER|TRAVAUX|COMPLEMENT|SUPPLEMENT|SUPLEMENT|PORTES?)( |$)' then return '602'; end if;
-  if m ~ '^ *(DEPOT|PRET) (DE )?M\.? ?BEDA' then return '462'; end if;
-  if m ~ '^ *DEPOT A (MR|M|MONSIEUR) BEDA' then return '462'; end if;
   if m ~ 'BOITE A PHARMACIE' then return '6054'; end if;
   if m ~ 'FRAIS MEDICAL|ORDONNANCE|MEDICAMENT' then return '664'; end if;
   if m ~ 'SURCHA|SURNOMBRE|(^| )PONT( |$)' then return '6181'; end if;
